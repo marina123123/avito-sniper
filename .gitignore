@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# Env
+.env
+
+# Data
+data/
+photos/
+*.gguf
+*.bin
+*.jpg
+*.png
+
+# Logs & temps
+*.log
+debug_*.html
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

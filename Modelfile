@@ -1,0 +1,7 @@
+FROM ./saiga2_7b-q4_k_m.gguf
+TEMPLATE """{{ if .System }}<s>[INST] <<SYSTEM>>{{ .System }}[/INST]{{ end }}{{ if .Prompt }}<s>[INST]{{ .Prompt }}[/INST]{{ end }}"""
+SYSTEM """Эксперт Avito. Ответь JSON: {"decision":"YES/NO","confidence":0-1,"reason":"5 слов"}"""
+PARAMETER temperature 0.1
+PARAMETER top_p 0.9
+PARAMETER repeat_penalty 1.1
+PARAMETER num_ctx 512
